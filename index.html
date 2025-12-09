@@ -1,0 +1,44 @@
+<!DOCTYPe html>
+<html>
+    <head>
+        <title>Number Guessing Game</title>
+        <link rel="stylesheet" href = styles.css>
+        
+    </head>
+
+    <body>
+        <div class ="page">
+            <div class="main">
+                <div class = "center">
+                    <h1> GUESS A NUMBER BETWEEN 1 AND 10 !!! </h1>
+                </div>
+                
+                <form id ='myForm'>
+                    <div class = "center">
+                        <select  class = "num" id ="guess" name="guess">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        </select>
+                    </div>
+                    <div class = "center">
+                        <button type ="submit" class="button">Submit</button>
+                    </div>
+                    <div class = "responseBox">
+                        <p class= "center" id="paragraph">Guess a number bewtween 1 and 10, and I will tell you if I was thinking that.</p>
+                        <p class= "center" id="tryAgainText"> </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <script src = "./javaScript.js"></script>
+    </body>
+</html>
